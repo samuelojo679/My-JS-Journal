@@ -1,0 +1,309 @@
+:root {
+    color-scheme: light;
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+    --color-green: #087b4c;
+    --color-green-dark: #075b3a;
+    --color-ink: #17251e;
+    --color-muted: #64736a;
+    --color-border: #e2eae5;
+    --shadow-card: 0 24px 70px rgba(22, 57, 39, 0.12);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    overflow-x: hidden;
+}
+
+body {
+    min-width: 280px;
+    min-height: 100vh;
+    min-height: 100dvh;
+    margin: 0;
+    color: var(--color-ink);
+    background:
+        radial-gradient(ellipse at 12% 8%, rgba(14, 129, 79, 0.09), transparent 34rem),
+        linear-gradient(145deg, #f8fbf9, #edf4ef);
+}
+
+button,
+input {
+    font: inherit;
+}
+
+.page-shell {
+    display: grid;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: clamp(0.75rem, 2.5vw, 2rem);
+    place-items: center;
+}
+
+.eligibility-card {
+    width: min(100%, 34rem);
+    max-width: 100%;
+    padding: clamp(1.25rem, 5vw, 3rem);
+    overflow: hidden;
+    border: 1px solid rgba(226, 234, 229, 0.9);
+    border-radius: 1.375rem;
+    background: #fff;
+    box-shadow: var(--shadow-card);
+}
+
+.brand-header,
+.brand-lockup,
+.national-identity {
+    display: flex;
+    align-items: center;
+}
+
+.brand-header {
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.brand-lockup {
+    gap: 0.75rem;
+    min-width: 0;
+}
+
+.inec-logo {
+    display: block;
+    width: clamp(8rem, 35vw, 10.5rem);
+    max-width: 100%;
+    height: auto;
+}
+
+.national-identity {
+    gap: 0.55rem;
+    color: var(--color-green-dark);
+    font-size: 0.68rem;
+    font-weight: 750;
+    letter-spacing: 0.12em;
+    white-space: nowrap;
+}
+
+.nigeria-flag {
+    display: flex;
+    width: 2.125rem;
+    height: 1.375rem;
+    overflow: hidden;
+    border: 1px solid #e4e9e5;
+    border-radius: 3px;
+    box-shadow: 0 2px 5px rgba(23, 37, 30, 0.1);
+}
+
+.nigeria-flag span {
+    flex: 1;
+}
+
+.nigeria-flag span:first-child,
+.nigeria-flag span:last-child {
+    background: #008751;
+}
+
+.nigeria-flag span:nth-child(2) {
+    background: #fff;
+}
+
+.card-content {
+    padding-top: clamp(2rem, 7vw, 2.75rem);
+}
+
+h1 {
+    margin: 0;
+    font-size: clamp(2rem, 7vw, 2.75rem);
+    font-weight: 720;
+    letter-spacing: -0.055em;
+    line-height: 1.12;
+}
+
+.intro {
+    margin: 0.75rem 0 2rem;
+    color: var(--color-muted);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 0.55rem;
+    font-size: 0.875rem;
+    font-weight: 650;
+}
+
+.date-input {
+    display: block;
+    width: 100%;
+    min-height: 3.25rem;
+    padding: 0.75rem 0.875rem;
+    border: 1px solid var(--color-border);
+    border-radius: 0.625rem;
+    background: #fff;
+    color: var(--color-ink);
+    transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.date-input:hover {
+    border-color: #b7c8bd;
+}
+
+.date-input::-webkit-calendar-picker-indicator {
+    padding: 0.25rem;
+    border-radius: 0.25rem;
+    cursor: pointer;
+    filter: invert(31%) sepia(48%) saturate(1035%) hue-rotate(105deg) brightness(91%) contrast(96%);
+}
+
+.date-input:focus-visible {
+    border-color: var(--color-green);
+    outline: none;
+    box-shadow: 0 0 0 0.22rem rgba(8, 123, 76, 0.13);
+}
+
+.result-box {
+    display: flex;
+    min-height: 3.25rem;
+    align-items: center;
+    margin-top: 1rem;
+    padding: 0.75rem 0.875rem;
+    border: 1px solid var(--color-border);
+    border-radius: 0.625rem;
+    background: #f7faf8;
+    color: var(--color-green-dark);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.result-box:empty {
+    display: none;
+}
+
+.check-button {
+    display: flex;
+    width: 100%;
+    min-height: 3.25rem;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1rem;
+    padding: 0.75rem 1rem;
+    border: 0;
+    border-radius: 0.625rem;
+    background: var(--color-green);
+    color: #fff;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 650;
+    transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.check-button:hover {
+    transform: translateY(-1px);
+    background: var(--color-green-dark);
+}
+
+.check-button:focus-visible {
+    outline: 3px solid rgba(8, 123, 76, 0.35);
+    outline-offset: 3px;
+}
+
+.check-button:active {
+    transform: translateY(0);
+}
+
+@media (max-width: 600px) {
+    .brand-header {
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .national-identity {
+        margin-left: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .eligibility-card {
+        padding: 1.25rem;
+        border-radius: 1rem;
+    }
+
+    .brand-header {
+        flex-wrap: nowrap;
+        gap: 0.5rem;
+    }
+
+    .brand-lockup {
+        flex: 0 1 auto;
+    }
+
+    .national-identity {
+        flex: 0 0 auto;
+        margin-left: auto;
+        gap: 0.35rem;
+        font-size: 0.58rem;
+        letter-spacing: 0.1em;
+    }
+
+    .inec-logo {
+        width: clamp(5.5rem, 34vw, 8rem);
+    }
+
+    h1 {
+        letter-spacing: -0.04em;
+    }
+}
+
+@media (max-width: 360px) {
+    .page-shell {
+        padding: 0.65rem;
+    }
+
+    .eligibility-card {
+        padding: 1rem;
+    }
+
+    .brand-header {
+        padding-bottom: 1rem;
+    }
+
+    .result-box,
+    .date-input,
+    .check-button {
+        min-height: 3rem;
+    }
+
+    .intro {
+        font-size: 0.92rem;
+    }
+}
+
+@media (max-width: 280px) {
+    .national-identity {
+        font-size: 0.5rem;
+        letter-spacing: 0.08em;
+    }
+
+    h1 {
+        font-size: 1.7rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}

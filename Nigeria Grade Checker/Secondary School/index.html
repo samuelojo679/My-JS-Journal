@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f7f4">
+    <title>GradeWise — Student Grade Checker</title>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <script src="sec.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <a class="brand" href="#" aria-label="GradeWise home">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M3.5 9.2 12 4.8l8.5 4.4L12 13.6 3.5 9.2Z" stroke="white" stroke-width="1.7" stroke-linejoin="round"/>
+                        <path d="M7.1 11.2v4.1c2.8 2.2 7 2.2 9.8 0v-4.1M20.5 9.4v5" stroke="white" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </span>
+                <span>GradeWise</span>
+            </a>
+            <div class="header-note">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M12 21s7-4.4 7-11a7 7 0 1 0-14 0c0 6.6 7 11 7 11Z" stroke="currentColor" stroke-width="1.7"/>
+                    <circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="1.7"/>
+                </svg>
+                Nigeria grading system
+            </div>
+        </header>
+
+        <main>
+            <section class="hero-grid" aria-label="Grade checker">
+                <div class="checker-card">
+                    <h1>Know your grade. Plan your next step.</h1>
+                    <p class="intro">Enter your exam score to see your grade and what it means. A clear answer, right when you need it.</p>
+
+                    <label class="score-label" for="score">Your score</label>
+                    <div class="score-control">
+                        <input id="score" type="number" min="0" max="100" step="any" placeholder="Enter a score from 0 to 100" inputmode="decimal">
+                        <button class="check-button" type="button" onclick="show()">
+                            Check grade
+                            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                                <path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="result-box" aria-live="polite" aria-atomic="true">
+                        <span id="display">Your grade will appear here</span>
+                    </div>
+                    <p class="score-hint">Use a score between 0 and 100.</p>
+                </div>
+
+                <aside class="photo-card" aria-label="A welcoming classroom">
+                    <div class="photo-content">
+                        <h2>Every result is a place to begin.</h2>
+                        <p>Understand your achievement and keep moving forward, one step at a time.</p>
+                    </div>
+                </aside>
+            </section>
+
+            <section class="grading-section" aria-labelledby="grading-title">
+                <div class="grading-heading">
+                    <h2 id="grading-title">Nigerian secondary school grade scale</h2>
+                    <p>See how each score maps to a grade.</p>
+                </div>
+                <div class="grade-grid">
+                    <div class="grade-item"><strong>A1</strong><span>75–100</span></div>
+                    <div class="grade-item"><strong>B2</strong><span>70–74</span></div>
+                    <div class="grade-item"><strong>B3</strong><span>65–69</span></div>
+                    <div class="grade-item"><strong>C4</strong><span>60–64</span></div>
+                    <div class="grade-item"><strong>C5</strong><span>55–59</span></div>
+                    <div class="grade-item"><strong>C6</strong><span>50–54</span></div>
+                    <div class="grade-item"><strong>D7</strong><span>45–49</span></div>
+                    <div class="grade-item"><strong>E8</strong><span>40–44</span></div>
+                    <div class="grade-item"><strong>F9</strong><span>0–39</span></div>
+                </div>
+            </section>
+        </main>
+
+        <footer>GradeWise · Made to make your results easier to understand.</footer>
+    </div>
+</body>
+</html>

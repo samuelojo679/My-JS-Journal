@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INEC Voter Eligibility Checker</title>
+    <link rel="icon" type="image/jpeg" href="nigeria-coat-of-arms.jpg">
+    <link rel="shortcut icon" type="image/jpeg" href="nigeria-coat-of-arms.jpg">
+    <link rel="stylesheet" href="style.css">
+    <script src="practice.js" defer></script>
+</head>
+<body>
+    <main class="page-shell">
+        <form class="eligibility-card">
+            <header class="brand-header">
+                <div class="brand-lockup">
+                    <img
+                        class="inec-logo"
+                        src="inec-logo.png"
+                        alt="INEC — Independent National Electoral Commission">
+                </div>
+                <div class="national-identity" aria-label="Nigeria">
+                    <span class="nigeria-flag" role="img" aria-label="Nigerian flag">
+                        <span></span><span></span><span></span>
+                    </span>
+                    <span>NIGERIA</span>
+                </div>
+            </header>
+
+            <div class="card-content">
+                <h1>Voter eligibility</h1>
+                <p class="intro">See if you meet Nigeria’s voting age requirement.</p>
+
+                <label class="form-label" for="birthdate">Date of birth</label>
+                <input class="date-input" type="date" id="birthdate">
+                <div id="result" class="result-box" role="status" aria-live="polite"></div>
+                <button onclick="check()" class="check-button" type="button">
+                    Check eligibility
+                </button>
+            </div>
+        </form>
+    </main>
+</body>
+</html>
