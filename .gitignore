@@ -1,0 +1,6 @@
+# Local environment files. Keep example templates eligible for version control.
+.env
+.env.local
+.env.production
+/js/supabase-config.js
+/Mini Cart/

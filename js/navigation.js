@@ -19,8 +19,7 @@
         const whatsappLink = document.createElement("a");
         whatsappLink.className = "whatsapp-float";
         whatsappLink.href = "https://wa.me/2348167935322?text=Hello%20Samuel%2C%20I%20found%20your%20JS%20Journal%20and%20would%20like%20to%20connect.";
-        whatsappLink.target = "_blank";
-        whatsappLink.rel = "noopener noreferrer";
+        whatsappLink.target = "_self";
         whatsappLink.setAttribute("aria-label", "Message Samuel O. Ojo on WhatsApp");
         whatsappLink.title = "Message on WhatsApp";
         whatsappLink.innerHTML = '<i class="bi bi-whatsapp" aria-hidden="true"></i>';
@@ -44,9 +43,9 @@
                     "</button>" +
                     '<nav class="site-nav" id="primary-navigation" aria-label="Main navigation">' + navLinks + "</nav>" +
                     '<div class="header-social" aria-label="Social profiles">' +
-                        '<a class="social-link" href="https://github.com/samuelojo679" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><i class="bi bi-github" aria-hidden="true"></i></a>' +
-                        '<a class="social-link" href="https://ng.linkedin.com/in/samuel-ojo-679orchid" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><i class="bi bi-linkedin" aria-hidden="true"></i></a>' +
-                        '<a class="social-link" href="https://x.com/samorchid02?s=1" target="_blank" rel="noopener noreferrer" aria-label="X profile"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>' +
+                        '<a class="social-link" href="https://github.com/samuelojo679" aria-label="GitHub profile"><i class="bi bi-github" aria-hidden="true"></i></a>' +
+                        '<a class="social-link" href="https://ng.linkedin.com/in/samuel-ojo-679orchid" aria-label="LinkedIn profile"><i class="bi bi-linkedin" aria-hidden="true"></i></a>' +
+                        '<a class="social-link" href="https://x.com/samorchid02?s=1" aria-label="X profile"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>' +
                     "</div>" +
                 "</div>" +
             "</header>";
@@ -114,16 +113,16 @@
                             "</div>" +
                             '<div class="footer-column"><h2>Connect</h2>' +
                                 '<a href="mailto:samuelojooladipupo@gmail.com">Email</a>' +
-                                '<a href="https://wa.me/2348167935322" target="_blank" rel="noopener noreferrer">WhatsApp</a>' +
-                                '<a href="https://github.com/samuelojo679" target="_blank" rel="noopener noreferrer">GitHub</a>' +
-                                '<a href="https://ng.linkedin.com/in/samuel-ojo-679orchid" target="_blank" rel="noopener noreferrer">LinkedIn</a>' +
-                                '<a href="https://x.com/samorchid02?s=1" target="_blank" rel="noopener noreferrer">X</a>' +
+                                '<a href="https://wa.me/2348167935322">WhatsApp</a>' +
+                                '<a href="https://github.com/samuelojo679">GitHub</a>' +
+                                '<a href="https://ng.linkedin.com/in/samuel-ojo-679orchid">LinkedIn</a>' +
+                                '<a href="https://x.com/samorchid02?s=1">X</a>' +
                             "</div>" +
                         "</nav>" +
                     "</div>" +
                     '<div class="footer-bottom">' +
                         '<span>© <span data-current-year></span> Samuel O. Ojo · My JS Journal</span>' +
-                        '<a class="sqi-affiliation" href="https://sqi.edu.ng/" target="_blank" rel="noopener noreferrer" aria-label="Visit SQI College of ICT website">' +
+                        '<a class="sqi-affiliation" href="https://sqi.edu.ng/" aria-label="Visit SQI College of ICT website">' +
                             '<span class="sqi-logo-frame"><img class="sqi-logo" src="' + base + 'assets/images/branding/sqi-logo.png" alt=""></span>' +
                             '<span class="sqi-affiliation-copy"><strong>SQI College of ICT</strong><small>My learning institution</small></span>' +
                             '<i class="bi bi-arrow-right-short" aria-hidden="true"></i>' +

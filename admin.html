@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7fb">
+    <meta name="description" content="ORCHIDEV Workspace administration.">
+    <title>Admin Console | ORCHIDEV</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/orchidev-favicon-32.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin-page">
+    <main class="admin-app">
+        <section class="login-screen" id="login-screen" aria-labelledby="login-title">
+            <div class="login-layout">
+                <div class="login-intro">
+                    <a class="brand-lockup" href="index.html" aria-label="ORCHIDEV Workspace home">
+                        <img src="assets/icons/logo-symbol.png" alt="">
+                        <span>ORCHIDEV</span>
+                    </a>
+                    <div class="login-intro-copy">
+                        <p class="eyebrow">WORKSPACE ADMINISTRATION</p>
+                        <h1>One place to manage your workspace content.</h1>
+                        <p>Sign in to manage the projects and learning resources that appear across ORCHIDEV.</p>
+                    </div>
+                    <p class="login-intro-footer">A private console for the ORCHIDEV administrator.</p>
+                </div>
+
+                <div class="login-panel">
+                    <div class="login-panel-content">
+                        <p class="eyebrow">ADMIN ACCESS</p>
+                        <h2 id="login-title">Welcome back</h2>
+                        <p class="login-description">Sign in with your administrator account to continue.</p>
+
+                        <form class="login-form" id="admin-login-form">
+                            <div class="form-field">
+                                <label for="admin-email-input">Email address</label>
+                                <input
+                                    id="admin-email-input"
+                                    name="email"
+                                    type="email"
+                                    autocomplete="username"
+                                    inputmode="email"
+                                    placeholder="you@example.com"
+                                    required
+                                >
+                            </div>
+                            <div class="form-field">
+                                <label for="admin-password-input">Password</label>
+                                <input
+                                    id="admin-password-input"
+                                    name="password"
+                                    type="password"
+                                    autocomplete="current-password"
+                                    placeholder="Enter your password"
+                                    required
+                                >
+                            </div>
+                            <p class="login-message" id="login-message" role="status" aria-live="polite"></p>
+                            <button class="primary-button login-submit" id="login-submit" type="submit">
+                                <span>Sign in</span>
+                                <svg viewBox="0 0 20 20" aria-hidden="true">
+                                    <path d="M4.5 10h10m-4-4 4 4-4 4" />
+                                </svg>
+                            </button>
+                        </form>
+
+                        <div class="login-security-note">
+                            <svg viewBox="0 0 20 20" aria-hidden="true">
+                                <path d="M10 2.5 16 5v4.6c0 3.6-2.5 6.3-6 7.9-3.5-1.6-6-4.3-6-7.9V5l6-2.5Z" />
+                                <path d="m7.5 9.8 1.7 1.7 3.4-3.6" />
+                            </svg>
+                            <span>Access is limited to the configured administrator account.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="dashboard" id="admin-dashboard" aria-label="Admin dashboard" hidden>
+            <aside class="admin-sidebar">
+                <a class="brand-lockup sidebar-brand" href="index.html" aria-label="ORCHIDEV Workspace home">
+                    <img src="assets/icons/logo-symbol.png" alt="">
+                    <span>ORCHIDEV<small>ADMIN CONSOLE</small></span>
+                </a>
+
+                <p class="sidebar-label">WORKSPACE</p>
+                <nav class="admin-navigation" aria-label="Admin sections">
+                    <button class="admin-nav-link is-active" type="button" data-section="overview" aria-current="page">
+                        <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="5.5" height="5.5" rx="1" /><rect x="11.5" y="3" width="5.5" height="5.5" rx="1" /><rect x="3" y="11.5" width="5.5" height="5.5" rx="1" /><rect x="11.5" y="11.5" width="5.5" height="5.5" rx="1" /></svg>
+                        <span>Overview</span>
+                    </button>
+                    <button class="admin-nav-link" type="button" data-section="content">
+                        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6.5h5l1.5 1.7H17v7.3H3z" /><path d="M3 6.5V5.2c0-.7.5-1.2 1.2-1.2h4L10 6h5.8c.7 0 1.2.5 1.2 1.2v1" /></svg>
+                        <span>Content Management</span>
+                    </button>
+                </nav>
+
+                <div class="sidebar-footer">
+                    <a class="workspace-link" href="index.html">
+                        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4H4.8A1.8 1.8 0 0 0 3 5.8v9.4A1.8 1.8 0 0 0 4.8 17h9.4a1.8 1.8 0 0 0 1.8-1.8V12" /><path d="M10 10 17 3m-5 0h5v5" /></svg>
+                        <span>Return to workspace</span>
+                    </a>
+                    <p>ORCHIDEV Workspace</p>
+                </div>
+            </aside>
+
+            <div class="dashboard-main">
+                <header class="dashboard-header">
+                    <div>
+                        <p class="header-eyebrow">ADMIN CONSOLE</p>
+                        <h1 id="section-title">Overview</h1>
+                    </div>
+                    <div class="header-account">
+                        <span class="account-indicator" aria-hidden="true"></span>
+                        <span class="account-email" id="admin-account-email">Administrator</span>
+                        <button class="sign-out-button" id="admin-sign-out" type="button">Sign out</button>
+                    </div>
+                </header>
+
+                <div class="dashboard-content">
+                    <p class="dashboard-notice" id="dashboard-notice" role="status" aria-live="polite" hidden></p>
+
+                    <section class="content-panel" data-section-panel="overview">
+                        <div class="overview-intro">
+                            <div>
+                                <p class="eyebrow">YOUR CONTROL CENTER</p>
+                                <h2>Welcome to your admin console.</h2>
+                                <p>Manage projects and assignments in one place, and publish only when content is ready.</p>
+                            </div>
+                            <span class="phase-badge">Content workspace</span>
+                        </div>
+                        <div class="overview-grid">
+                            <article class="overview-card">
+                                <span class="card-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 20 20"><path d="M3 6.5h5l1.5 1.7H17v7.3H3z" /><path d="M3 6.5V5.2c0-.7.5-1.2 1.2-1.2h4L10 6h5.8c.7 0 1.2.5 1.2 1.2v1" /></svg>
+                                </span>
+                                <h3>Content Management</h3>
+                                <p>Create and edit projects or assignments, manage private icons, and publish or unpublish workspace content.</p>
+                                <button class="text-link" type="button" data-go-to="content">Manage content <span aria-hidden="true">→</span></button>
+                            </article>
+                        </div>
+                        <div class="overview-footnote">
+                            <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" /><path d="M10 9v4m0-7h.01" /></svg>
+                            <p>New content is saved as a private draft. Publishing creates a separate public icon copy.</p>
+                        </div>
+                    </section>
+
+                    <section class="content-panel" data-section-panel="content" hidden>
+                        <div class="projects-manager" id="projects-manager">
+                            <div class="section-heading projects-heading">
+                                <div>
+                                    <p class="eyebrow">CONTENT MANAGEMENT</p>
+                                    <h2>Workspace content</h2>
+                                    <p>Manage projects and assignments. New content is saved as a private draft.</p>
+                                </div>
+                                <button class="primary-button" id="new-content-button" type="button">New Content</button>
+                            </div>
+                            <div class="content-filters" aria-label="Filter workspace content">
+                                <label class="content-filter">
+                                    <span>Type</span>
+                                    <select id="content-type-filter">
+                                        <option value="all">All content</option>
+                                        <option value="project">Projects</option>
+                                        <option value="assignment">Assignments</option>
+                                    </select>
+                                </label>
+                                <label class="content-filter">
+                                    <span>Status</span>
+                                    <select id="content-status-filter">
+                                        <option value="all">All statuses</option>
+                                        <option value="draft">Drafts</option>
+                                        <option value="published">Published</option>
+                                        <option value="archived">Archived</option>
+                                    </select>
+                                </label>
+                            </div>
+                            <p class="project-feedback" id="content-feedback" role="status" aria-live="polite" hidden></p>
+                            <div class="project-list" id="content-list" hidden></div>
+                            <div class="project-empty" id="content-empty" hidden>
+                                <span class="project-empty-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 20 20"><path d="M3 6.5h5l1.5 1.7H17v7.3H3z" /><path d="M3 6.5V5.2c0-.7.5-1.2 1.2-1.2h4L10 6h5.8c.7 0 1.2.5 1.2 1.2v1" /></svg>
+                                </span>
+                                <h3 id="content-empty-title">No content found</h3>
+                                <p id="content-empty-description">Try different filters, or use New Content to create a private draft.</p>
+                            </div>
+                        </div>
+
+                        <section class="project-form-panel" id="project-form-panel" aria-labelledby="project-form-heading" hidden>
+                            <div class="project-form-heading">
+                                <div>
+                                    <p class="eyebrow">CONTENT DETAILS</p>
+                                    <h2 id="project-form-heading">New content</h2>
+                                </div>
+                            </div>
+                            <p class="project-form-note" id="content-form-note">New content is saved as a private draft. Original icons stay private; publishing creates a separate public copy.</p>
+                            <form class="project-form" id="project-form">
+                                <input id="project-record-id" name="recordId" type="hidden">
+                                <div class="project-form-grid">
+                                    <div class="form-field" id="content-type-field">
+                                        <label for="content-form-type">Content type</label>
+                                        <select id="content-form-type" name="contentType" required>
+                                            <option value="project">Project</option>
+                                            <option value="assignment">Assignment</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-field">
+                                        <label for="project-title" id="content-title-label">Project title</label>
+                                        <input id="project-title" name="title" type="text" maxlength="160" autocomplete="off" required>
+                                    </div>
+                                    <div class="form-field">
+                                        <label for="project-category">Category</label>
+                                        <input id="project-category" name="category" type="text" maxlength="100" autocomplete="off">
+                                    </div>
+                                    <div class="form-field form-field-wide">
+                                        <label for="project-description" id="content-description-label">Short description</label>
+                                        <textarea id="project-description" name="description" rows="3"></textarea>
+                                    </div>
+                                    <div class="form-field form-field-wide">
+                                        <label for="project-body" id="content-body-label">Detailed project information</label>
+                                        <textarea id="project-body" name="body" rows="6"></textarea>
+                                    </div>
+                                    <div class="form-field form-field-wide project-icon-field">
+                                        <label for="project-icon-file">Content icon <span class="optional-label">Optional</span></label>
+                                        <div class="project-icon-uploader">
+                                            <div class="project-icon-preview" aria-label="Project icon preview">
+                                                <img id="project-icon-preview-image" alt="Project icon preview" hidden>
+                                                <p id="project-icon-preview-empty">No icon selected</p>
+                                            </div>
+                                            <div class="project-icon-controls">
+                                                <input id="project-icon-file" name="projectIcon" type="file" accept=".png,.jpg,.jpeg,.webp,image/png,image/jpeg,image/webp">
+                                                <p class="project-icon-help">PNG, JPG, JPEG or WebP. Maximum 2 MB. Stored privately; uploading does not publish this icon.</p>
+                                                <p class="project-icon-feedback" id="project-icon-feedback" role="status" aria-live="polite" hidden></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form-field" data-project-only>
+                                        <label for="project-technologies">Technologies used</label>
+                                        <textarea id="project-technologies" name="technologies" rows="4" placeholder="One technology per line"></textarea>
+                                    </div>
+                                    <div class="form-field" data-project-only>
+                                        <label for="project-features">Features or concepts demonstrated</label>
+                                        <textarea id="project-features" name="features" rows="4" placeholder="One feature or concept per line"></textarea>
+                                    </div>
+                                    <div class="form-field" data-project-only>
+                                        <label for="project-deployment-url">Vercel deployment URL</label>
+                                        <input id="project-deployment-url" name="deploymentUrl" type="url" inputmode="url" placeholder="https://project.vercel.app">
+                                    </div>
+                                    <div class="form-field" data-project-only>
+                                        <label for="project-github-url">GitHub URL <span class="optional-label">Optional</span></label>
+                                        <input id="project-github-url" name="githubUrl" type="url" inputmode="url" placeholder="https://github.com/username/project">
+                                    </div>
+                                </div>
+                                <p class="project-form-feedback" id="project-form-feedback" role="status" aria-live="polite" hidden></p>
+                                <div class="project-form-actions">
+                                    <button class="project-cancel-button" id="cancel-project-button" type="button">Cancel</button>
+                                    <button class="primary-button" id="save-project-button" type="submit">Save as Draft</button>
+                                </div>
+                            </form>
+                        </section>
+                    </section>
+
+                </div>
+            </div>
+        </section>
+    </main>
+    <script type="module" src="js/admin.js"></script>
+</body>
+</html>
